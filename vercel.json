@@ -1,0 +1,267 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": "site",
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/page31062289.html",
+      "destination": "/presentations/",
+      "permanent": true
+    },
+    {
+      "source": "/page30880066.html",
+      "destination": "/kmzh/",
+      "permanent": true
+    },
+    {
+      "source": "/page31336897.html",
+      "destination": "/lectures/",
+      "permanent": true
+    },
+    {
+      "source": "/page31301461.html",
+      "destination": "/labs/",
+      "permanent": true
+    },
+    {
+      "source": "/page31673771.html",
+      "destination": "/media/",
+      "permanent": true
+    },
+    {
+      "source": "/page31553688.html",
+      "destination": "/tests/",
+      "permanent": true
+    },
+    {
+      "source": "/page34046161.html",
+      "destination": "/reports/",
+      "permanent": true
+    },
+    {
+      "source": "/page34048099.html",
+      "destination": "/program/",
+      "permanent": true
+    },
+    {
+      "source": "/page31064251.html",
+      "destination": "/kmzh/bio/",
+      "permanent": true
+    },
+    {
+      "source": "/page31156133.html",
+      "destination": "/presentations/bio/",
+      "permanent": true
+    },
+    {
+      "source": "/page31080632.html",
+      "destination": "/kmzh/math/",
+      "permanent": true
+    },
+    {
+      "source": "/page31156740.html",
+      "destination": "/presentations/math/",
+      "permanent": true
+    },
+    {
+      "source": "/page31082221.html",
+      "destination": "/kmzh/chem/",
+      "permanent": true
+    },
+    {
+      "source": "/page31156993.html",
+      "destination": "/presentations/chem/",
+      "permanent": true
+    },
+    {
+      "source": "/page31080003.html",
+      "destination": "/kmzh/inf/",
+      "permanent": true
+    },
+    {
+      "source": "/page31156595.html",
+      "destination": "/presentations/inf/",
+      "permanent": true
+    },
+    {
+      "source": "/page31080875.html",
+      "destination": "/kmzh/hist/",
+      "permanent": true
+    },
+    {
+      "source": "/page31156877.html",
+      "destination": "/presentations/hist/",
+      "permanent": true
+    },
+    {
+      "source": "/page31079697.html",
+      "destination": "/kmzh/pe/",
+      "permanent": true
+    },
+    {
+      "source": "/page31156452.html",
+      "destination": "/presentations/pe/",
+      "permanent": true
+    },
+    {
+      "source": "/page31419475.html",
+      "destination": "/lectures/1/",
+      "permanent": true
+    },
+    {
+      "source": "/page31420039.html",
+      "destination": "/lectures/2/",
+      "permanent": true
+    },
+    {
+      "source": "/page31423200.html",
+      "destination": "/lectures/3/",
+      "permanent": true
+    },
+    {
+      "source": "/page31423293.html",
+      "destination": "/lectures/4/",
+      "permanent": true
+    },
+    {
+      "source": "/page31423472.html",
+      "destination": "/lectures/5/",
+      "permanent": true
+    },
+    {
+      "source": "/page31423583.html",
+      "destination": "/lectures/6/",
+      "permanent": true
+    },
+    {
+      "source": "/page31425147.html",
+      "destination": "/lectures/7/",
+      "permanent": true
+    },
+    {
+      "source": "/page31485511.html",
+      "destination": "/lectures/8/",
+      "permanent": true
+    },
+    {
+      "source": "/page31485629.html",
+      "destination": "/lectures/9/",
+      "permanent": true
+    },
+    {
+      "source": "/page31485728.html",
+      "destination": "/lectures/10/",
+      "permanent": true
+    },
+    {
+      "source": "/page31485825.html",
+      "destination": "/lectures/11/",
+      "permanent": true
+    },
+    {
+      "source": "/page31485929.html",
+      "destination": "/lectures/12/",
+      "permanent": true
+    },
+    {
+      "source": "/page31486038.html",
+      "destination": "/lectures/13/",
+      "permanent": true
+    },
+    {
+      "source": "/page31486145.html",
+      "destination": "/lectures/14/",
+      "permanent": true
+    },
+    {
+      "source": "/page31486189.html",
+      "destination": "/lectures/15/",
+      "permanent": true
+    },
+    {
+      "source": "/page31534232.html",
+      "destination": "/tests/bio/",
+      "permanent": true
+    },
+    {
+      "source": "/page31520946.html",
+      "destination": "/tests/math/",
+      "permanent": true
+    },
+    {
+      "source": "/page31514543.html",
+      "destination": "/tests/inf/",
+      "permanent": true
+    },
+    {
+      "source": "/page31521339.html",
+      "destination": "/tests/pe/",
+      "permanent": true
+    },
+    {
+      "source": "/page31515724.html",
+      "destination": "/tests/hist/",
+      "permanent": true
+    },
+    {
+      "source": "/page31501693.html",
+      "destination": "/tests/chem/",
+      "permanent": true
+    },
+    {
+      "source": "/page34051200.html",
+      "destination": "/kmzh/art/",
+      "permanent": true
+    },
+    {
+      "source": "/page34051206.html",
+      "destination": "/kmzh/mus/",
+      "permanent": true
+    },
+    {
+      "source": "/page34051216.html",
+      "destination": "/kmzh/lit/",
+      "permanent": true
+    },
+    {
+      "source": "/page34051225.html",
+      "destination": "/presentations/art/",
+      "permanent": true
+    },
+    {
+      "source": "/page34051228.html",
+      "destination": "/presentations/mus/",
+      "permanent": true
+    },
+    {
+      "source": "/page34051231.html",
+      "destination": "/presentations/lit/",
+      "permanent": true
+    },
+    {
+      "source": "/page35369905.html",
+      "destination": "/presentations/",
+      "permanent": true
+    },
+    {
+      "source": "/page34045657.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    }
+  ]
+}

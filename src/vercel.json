@@ -1,0 +1,17 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/page31062289.html", "destination": "/presentations/", "permanent": true },
+    { "source": "/page30880066.html", "destination": "/kmzh/", "permanent": true },
+    { "source": "/page31336897.html", "destination": "/lectures/", "permanent": true },
+    { "source": "/page31301461.html", "destination": "/labs/", "permanent": true },
+    { "source": "/page31673771.html", "destination": "/media/", "permanent": true },
+    { "source": "/page31553688.html", "destination": "/tests/", "permanent": true },
+    { "source": "/page34046161.html", "destination": "/reports/", "permanent": true },
+    { "source": "/page34048099.html", "destination": "/program/", "permanent": true }
+  ],
+  "headers": [
+    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] }
+  ]
+}
